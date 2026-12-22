@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NervesLaunch — магазин клиента, привилегий, кейсов и косметики</title>
-<meta name="description" content="NervesLaunch — официальный магазин клиента, привилегий, кейсов и косметики для Minecraft. Клиент на 30 дней, 90 дней и навсегда. Мгновенная выдача, поддержка в Discord.">
+<title>NervesLaunch — магазин клиента</title>
+<meta name="description" content="NervesLaunch — официальный магазин клиента для Minecraft: доступ на 30 дней, 90 дней и навсегда. Активация по нику за 1–5 минут, помощь в Discord.">
 <meta name="theme-color" content="#05070f">
 <meta name="author" content="NervesLaunch">
 <meta name="copyright" content="NervesLaunch">
@@ -197,6 +197,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .client-card .price span{font-family:var(--mono);font-size:12px;color:var(--muted)}
 .client-card .feat-list{margin-bottom:20px}
 
+/* помощь */
+.help-contact{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap;margin-top:18px;padding-top:16px;border-top:1px dashed rgba(96,132,255,.25)}
+.help-contact b{display:block;font-size:14.5px;margin-bottom:3px}
+.help-contact span{display:block;font-size:12.5px;color:var(--muted);line-height:1.4;max-width:260px}
+
 /* косметика */
 .c-card{flex-direction:row;align-items:center;gap:14px;padding:14px 14px 14px 16px;flex-wrap:wrap}
 .c-card .card-ico{margin:0;flex:0 0 auto;width:50px;height:50px}
@@ -385,11 +390,7 @@ footer{margin-top:74px;border-top:1px solid rgba(96,132,255,.16);background:rgba
     </a>
     <nav class="nav" id="nav" aria-label="Основная навигация">
       <a href="#client">Клиент</a>
-      <a href="#privileges">Привилегии</a>
-      <a href="#cases">Кейсы</a>
-      <a href="#cosmetics">Косметика</a>
-      <a href="#how">Как купить</a>
-      <a href="#faq">FAQ</a>
+      <a href="#help">Помощь</a>
     </nav>
     <div class="top-actions">
       <button class="cart-btn" id="cartOpen" type="button" aria-label="Открыть корзину">
@@ -407,16 +408,16 @@ footer{margin-top:74px;border-top:1px solid rgba(96,132,255,.16);background:rgba
     <div class="hero-copy">
       <div class="eyebrow"><span class="dot"></span> Официальный магазин NervesLaunch</div>
       <h1 id="heroTitle">Прокачай свою игру <em>до максимума</em></h1>
-      <p class="lead">Клиент, привилегии, кейсы и косметика для Minecraft. Выбираешь товар, оформляешь заказ — и всё появляется в игре за пару минут.</p>
+      <p class="lead">Клиент NervesLaunch для Minecraft: полный набор возможностей на 30 дней, 90 дней или навсегда. Оформляешь заказ — и доступ появляется в игре за пару минут.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#client">Выбрать клиент
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
         </a>
-        <a class="btn btn-ghost" href="#privileges">Смотреть привилегии</a>
+        <a class="btn btn-ghost" href="#help">Помощь</a>
       </div>
       <ul class="hero-points">
         <li>Выдача за 1–5 минут</li>
-        <li>Игроки NervesLauncher</li>
+        <li>Активация по нику</li>
         <li>Поддержка в Discord</li>
       </ul>
     </div>
@@ -462,15 +463,15 @@ footer{margin-top:74px;border-top:1px solid rgba(96,132,255,.16);background:rgba
         <path d="M196 172 Q210 182 224 172" fill="none" stroke="#9a5c44" stroke-width="5" stroke-linecap="round" />
       </svg>
       <div class="float-chip chip-1"><i style="background:#5fe1ff"></i> NervesLauncher</div>
-      <div class="float-chip chip-2"><i style="background:#c6ff5e"></i> Косметика для игрока</div>
-      <div class="float-chip chip-3"><i style="background:#ffbf5a"></i> VIP · 99 ₽</div>
+      <div class="float-chip chip-2"><i style="background:#c6ff5e"></i> Клиент · 30 / 90 дней</div>
+      <div class="float-chip chip-3"><i style="background:#ffbf5a"></i> Клиент навсегда · 990 ₽</div>
     </div>
   </section>
 
   <section class="strip wrap" aria-label="Преимущества магазина">
     <div class="strip-item"><span class="si"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12z" /></svg></span><div><b>Быстрая выдача</b><span>обычно 1–5 минут</span></div></div>
     <div class="strip-item"><span class="si"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2.5" /><path d="M8.5 10V7.5a3.5 3.5 0 0 1 7 0V10" /></svg></span><div><b>Безопасно</b><span>никаких данных от аккаунта</span></div></div>
-    <div class="strip-item"><span class="si"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 16 0v5a2.5 2.5 0 0 1-2.5 2.5H15V13h5" /><path d="M4 12v5A2.5 2.5 0 0 0 6.5 19.5H9V13H4" /></svg></span><div><b>Поддержка</b><span>ответим в Discord</span></div></div>
+    <div class="strip-item"><span class="si"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 16 0v5a2.5 2.5 0 0 1-2.5 2.5H15V13h5" /><path d="M4 12v5A2.5 2.5 0 0 0 6.5 19.5H9V13H4" /></svg></span><div><b>Поддержка</b><span>раздел «Помощь» и Discord</span></div></div>
     <div class="strip-item"><span class="si"><svg viewBox="0 0 24 24"><path d="M12 3l2.4 5.2 5.6.7-4.1 3.9 1.1 5.6L12 15.7 6.9 18.4 8 12.8 4 8.9l5.6-.7z" /></svg></span><div><b>Честные условия</b><span>без скрытых платежей</span></div></div>
   </section>
 
@@ -486,76 +487,39 @@ footer{margin-top:74px;border-top:1px solid rgba(96,132,255,.16);background:rgba
     <div class="grid-3" id="clientGrid"></div>
   </section>
 
-  <section class="section wrap" id="privileges" aria-labelledby="privTitle">
+  <section class="section wrap" id="help" aria-labelledby="helpTitle">
     <div class="sec-head">
       <div>
-        <div class="sec-kicker">02 — Привилегии</div>
-        <h2 id="privTitle">Выбери свой уровень</h2>
-        <p>Привилегии открывают новые команды, возможности и выделяют тебя среди игроков сервера.</p>
+        <div class="sec-kicker">02 — Помощь</div>
+        <h2 id="helpTitle">Помощь и активация</h2>
+        <p>Как получить доступ к клиенту и куда написать, если что-то пошло не так.</p>
       </div>
-      <div class="sec-note">Оплата — после оформления заказа с поддержкой. Выдача в течение 1–5 минут.</div>
-    </div>
-    <div class="grid-4" id="privilegesGrid"></div>
-  </section>
-
-  <section class="section wrap" id="cases" aria-labelledby="casesTitle">
-    <div class="sec-head">
-      <div>
-        <div class="sec-kicker">03 — Кейсы</div>
-        <h2 id="casesTitle">Испытай удачу</h2>
-        <p>Случайные награды с разными шансами: от ресурсов до редкой экипировки и косметики.</p>
-      </div>
-    </div>
-    <div class="grid-3" id="casesGrid"></div>
-  </section>
-
-  <section class="section wrap" id="cosmetics" aria-labelledby="cosTitle">
-    <div class="sec-head">
-      <div>
-        <div class="sec-kicker">04 — Косметика</div>
-        <h2 id="cosTitle">Стиль твоего персонажа</h2>
-        <p>Плащи, шляпы и рюкзаки, которые видят игроки, заходящие через NervesLauncher.</p>
-      </div>
-      <div class="sec-note">Косметика привязывается к нику и отображается у всех игроков лаунчера.</div>
-    </div>
-    <div class="grid-cosm" id="cosmeticsGrid"></div>
-  </section>
-
-  <section class="section wrap" id="how" aria-labelledby="howTitle">
-    <div class="sec-head">
-      <div>
-        <div class="sec-kicker">05 — Как купить</div>
-        <h2 id="howTitle">Три шага до игры</h2>
-        <p>Всё просто: выбираешь товар, оформляешь заказ и оплачиваешь удобным способом.</p>
-      </div>
+      <div class="sec-note">Поддержка отвечает в Discord. Данные аккаунта не нужны — только ник.</div>
     </div>
     <div class="how-grid">
       <div class="steps">
-        <div class="step"><div class="step-n">1</div><h3>Выбери товар</h3><p>Добавь клиент, привилегию, кейс или косметику в корзину — можно сразу несколько позиций.</p></div>
-        <div class="step"><div class="step-n">2</div><h3>Оформи заказ</h3><p>Укажи свой ник в Minecraft и способ связи. Мы создадим номер заказа и текст заявки.</p></div>
-        <div class="step"><div class="step-n">3</div><h3>Оплати и получи</h3><p>Поддержка в Discord подтверждает оплату, после чего товар появляется в игре в течение 1–5 минут.</p></div>
+        <div class="step"><div class="step-n">1</div><h3>Выбери тариф</h3><p>Добавь в корзину клиент на 30 дней, 90 дней или навсегда и нажми «Оформить заказ».</p></div>
+        <div class="step"><div class="step-n">2</div><h3>Оформи заявку</h3><p>Укажи ник в Minecraft и способ связи. Сайт создаст номер заказа и текст заявки — скопируй его.</p></div>
+        <div class="step"><div class="step-n">3</div><h3>Оплати и играй</h3><p>Отправь заявку в поддержку и оплати удобным способом. Доступ активируется в течение 1–5 минут.</p></div>
       </div>
       <div class="pay-panel">
-        <h3>Оплата и выдача</h3>
-        <p>Клиент активируется по нику, привилегии выдаются через LuckPerms, косметика — в лаунчере NervesLauncher. Данные аккаунта не требуются: нужен только ник.</p>
+        <h3>Оплата и активация</h3>
+        <p>Клиент привязывается к нику и работает через NervesLauncher. Оплата проходит через поддержку в Discord — после подтверждения доступ активируется автоматически.</p>
         <div class="chips">
           <span class="chip">СБП</span>
           <span class="chip">Банковская карта</span>
           <span class="chip">Криптовалюта</span>
           <span class="chip">По договорённости</span>
         </div>
+        <div class="help-contact">
+          <div>
+            <b>Остались вопросы?</b>
+            <span id="helpStatus">Напиши нам в Discord — поможем с выбором тарифа, оплатой и активацией.</span>
+          </div>
+          <a class="btn btn-primary btn-sm" id="helpDiscord" href="#" target="_blank" rel="noopener">Написать в Discord</a>
+        </div>
       </div>
     </div>
-  </section>
-
-  <section class="section wrap" id="faq" aria-labelledby="faqTitle">
-    <div class="sec-head">
-      <div>
-        <div class="sec-kicker">06 — FAQ</div>
-        <h2 id="faqTitle">Частые вопросы</h2>
-      </div>
-    </div>
-    <div class="faq" id="faqList"></div>
   </section>
 </main>
 
@@ -567,14 +531,11 @@ footer{margin-top:74px;border-top:1px solid rgba(96,132,255,.16);background:rgba
           <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 211 186" fill="none" stroke="#5fe1ff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M133.5 17V76.5" /><path d="M133.5 76.5H195" /><path d="M133.5 76.5L87.5 112.5" /><path d="M87.5 112.5H18" /><path d="M87.5 112.5V170" /></svg></span>
           <span class="brand-name">Nerves<span>Launch</span></span>
         </a>
-        <p>Магазин клиента, привилегий, кейсов и косметики для игроков Minecraft и лаунчера NervesLauncher.</p>
+        <p>Магазин клиента NervesLaunch для Minecraft: доступ на 30 дней, 90 дней и навсегда.</p>
       </div>
       <nav class="foot-links" aria-label="Навигация в подвале">
         <a href="#client">Клиент</a>
-        <a href="#privileges">Привилегии</a>
-        <a href="#cases">Кейсы</a>
-        <a href="#cosmetics">Косметика</a>
-        <a href="#faq">FAQ</a>
+        <a href="#help">Помощь</a>
       </nav>
     </div>
     <div class="foot-bottom">
@@ -636,42 +597,6 @@ const CONFIG = {
       features: ["Всё из тарифа на 30 дней", "90 дней доступа", "Новые функции без доплаты", "Поддержка в Discord"] },
     { id: "client-forever", name: "Клиент навсегда", term: "Навсегда", price: 990, accent: "#b58cff", icon: "client", badge: "ЛУЧШАЯ ЦЕНА", desc: "Один платёж — доступ навсегда",
       features: ["Всё из тарифа на 90 дней", "Бессрочный доступ", "Все будущие обновления бесплатно", "Максимальный приоритет поддержки"] }
-  ],
-  privileges: [
-    { id: "vip", name: "VIP", price: 99, accent: "#4f7dff", icon: "gem", desc: "Старт для комфортной игры",
-      features: ["Префикс [VIP] в чате", "/kit vip каждые 24 часа", "3 точки /home", "Цветной ник в табе"] },
-    { id: "premium", name: "PREMIUM", price: 249, accent: "#5fe1ff", icon: "crown", badge: "ХИТ", hit: true, desc: "Больше возможностей каждый день",
-      features: ["Всё из VIP", "/kit premium каждые 12 часов", "5 точек /home", "/craft и /ec", "Приоритетный вход на сервер"] },
-    { id: "emperor", name: "ИМПЕРАТОР", price: 599, accent: "#c6ff5e", icon: "star", desc: "Для серьёзной игры",
-      features: ["Всё из PREMIUM", "/kit emperor каждые 8 часов", "10 точек /home", "/fly в своём регионе", "/feed и /heal", "+15% к игровой валюте"] },
-    { id: "legend", name: "ЛЕГЕНДА", price: 1299, accent: "#b58cff", icon: "diamond", desc: "Максимальный набор привилегий",
-      features: ["Всё из ИМПЕРАТОР", "/kit legend каждые 6 часов", "20 точек /home", "/nick — свой ник в чате", "Значок в чате и табе", "Доступ к бета-функциям"] }
-  ],
-  cases: [
-    { id: "case-standard", name: "Обычный кейс", price: 49, accent: "#4f7dff", icon: "cube", desc: "3 предмета из повседневного лута",
-      inside: ["Ресурсы и еда", "Монеты сервера", "Небольшой шанс на чары"] },
-    { id: "case-rare", name: "Редкий кейс", price: 149, accent: "#5fe1ff", icon: "cube2", desc: "Больше ценности — выше шансы",
-      inside: ["Донат-валюта", "Редкие зачарования", "Ключ от следующего кейса"] },
-    { id: "case-legend", name: "Легендарный кейс", price: 349, accent: "#ffbf5a", icon: "cube3", badge: "ТОП", desc: "Лучший лут сервера",
-      inside: ["Топ-экипировка", "Редкие косметические предметы", "Крупная сумма валюты"] }
-  ],
-  cosmetics: [
-    { id: "cloak-barsik", name: "Плащ «Барсик»", cat: "Плащ", price: 0, accent: "#ffbf5a", icon: "cloak", badge: "БЕСПЛАТНО", freeBadge: true, desc: "Снежный барс на спине" },
-    { id: "cloak-nerves", name: "Плащ «Nerves»", cat: "Плащ", price: 149, accent: "#4f7dff", icon: "cloak", desc: "Фирменный плащ со знаком лаунчера" },
-    { id: "cloak-neon", name: "Плащ «Неон»", cat: "Плащ", price: 149, accent: "#5fe1ff", icon: "cloak", desc: "Яркий неоновый градиент" },
-    { id: "hat-crown", name: "Шляпа «Корона»", cat: "Шляпа", price: 199, accent: "#ffd166", icon: "hat", desc: "Золотая корона для избранных" },
-    { id: "hat-halo", name: "Шляпа «Нимб»", cat: "Шляпа", price: 149, accent: "#c6ff5e", icon: "hat", desc: "Сияющий нимб над головой" },
-    { id: "backpack-rocket", name: "Рюкзак «Ракета»", cat: "Рюкзак", price: 199, accent: "#b58cff", icon: "bag", desc: "Космический стиль на спине" }
-  ],
-  faq: [
-    { q: "Чем отличаются тарифы клиента на 30 и 90 дней и навсегда?", a: "Все тарифы открывают полный набор возможностей клиента. Разница только в сроке доступа: 30 дней, 90 дней (выгоднее) или навсегда. После оплаты доступ привязывается к нику и активируется в течение 1–5 минут." },
-    { q: "Можно ли продлить клиент после окончания срока?", a: "Да. Когда срок доступа подойдёт к концу, оформите новый заказ — отсчёт продолжится от даты оплаты. Тариф «навсегда» продлевать не нужно." },
-    { q: "Как быстро придёт товар после оплаты?", a: "Обычно выдача занимает от 1 до 5 минут. Клиент активируется по нику, привилегии выдаются через LuckPerms, косметика — в лаунчере NervesLauncher." },
-    { q: "Нужна ли лицензия Minecraft?", a: "Нет. Сервер и лаунчер NervesLauncher работают в оффлайн-режиме — достаточно ника." },
-    { q: "Куда вводить данные для входа?", a: "Никуда. Для входа в игру нужен только ник; на сайте он нужен, чтобы привязать заказ к персонажу." },
-    { q: "Что делать, если товар не пришёл?", a: "Откройте оформленный заказ, скопируйте его и напишите в поддержку с номером заказа — проверим и выдадим вручную." },
-    { q: "Косметику видят другие игроки?", a: "Да, если они заходят в игру через NervesLauncher. В обычных лаунчерах аксессуары не отображаются." },
-    { q: "Можно ли вернуть деньги?", a: "Если товар ещё не выдан, напишите в поддержку до выдачи — решим вопрос." }
   ]
 };
 
@@ -680,25 +605,15 @@ const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmt = (n) => Number(n).toLocaleString("ru-RU") + " " + CONFIG.currency;
 
-/* ---------- иконки товаров (всё рисуется кодом, без картинок-файлов) ---------- */
+/* ---------- иконка клиента (всё рисуется кодом, без картинок-файлов) ---------- */
 const ICONS = {
-  gem: (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l10 8-10 18L6 11z" fill="${c}" opacity=".28"/><path d="M16 3l10 8-10 18L6 11z" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/><path d="M6 11h20M16 3l-4 8 4 18 4-18-4-8" fill="none" stroke="${c}" stroke-width="1.4" opacity=".7"/></svg>`,
-  crown: (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 25L2 9l8 6 6-10 6 10 8-6-2 16z" fill="${c}" opacity=".25"/><path d="M4 25L2 9l8 6 6-10 6 10 8-6-2 16z" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/><path d="M4 25h24" stroke="${c}" stroke-width="2" stroke-linecap="round"/></svg>`,
-  star: (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l4.2 9 9.8 1.2-7.3 6.6 1.9 9.7L16 23.6 7.4 28.5l1.9-9.7L2 12.2 11.8 11z" fill="${c}" opacity=".25"/><path d="M16 2l4.2 9 9.8 1.2-7.3 6.6 1.9 9.7L16 23.6 7.4 28.5l1.9-9.7L2 12.2 11.8 11z" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/></svg>`,
-  diamond: (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4h14l6 8-13 17L3 12z" fill="${c}" opacity=".25"/><path d="M9 4h14l6 8-13 17L3 12z" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/><path d="M3 12h26M9 4l7 8 7-8M16 12v17" fill="none" stroke="${c}" stroke-width="1.4" opacity=".7"/></svg>`,
-  cube: (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 6v14l-11 6-11-6V9z" fill="${c}" opacity=".22"/><path d="M16 3l11 6v14l-11 6-11-6V9z" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/><path d="M5 9l11 6 11-6M16 15v14" fill="none" stroke="${c}" stroke-width="1.5" opacity=".8"/></svg>`,
-  cube2: (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l12 7v14l-12 7-12-7V9z" fill="${c}" opacity=".25"/><path d="M16 2l12 7v14l-12 7-12-7V9z" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/><path d="M4 9l12 7 12-7M16 16v14" fill="none" stroke="${c}" stroke-width="1.5" opacity=".8"/><circle cx="16" cy="14" r="2.6" fill="${c}"/></svg>`,
-  cube3: (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l12 7v14l-12 7-12-7V9z" fill="${c}" opacity=".28"/><path d="M16 2l12 7v14l-12 7-12-7V9z" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/><path d="M4 9l12 7 12-7M16 16v14" fill="none" stroke="${c}" stroke-width="1.5" opacity=".8"/><path d="M16 8l1.6 3.4 3.6.4-2.7 2.4.8 3.6L16 16.1 12.7 17.8l.8-3.6-2.7-2.4 3.6-.4z" fill="${c}"/></svg>`,
-  cloak: (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 3h10l4 9c2 7 2 12 2 17-5 1.6-9 1.6-11 1.6S9 30.6 4 29c0-5 0-10 2-17z" fill="${c}" opacity=".25"/><path d="M11 3h10l4 9c2 7 2 12 2 17-5 1.6-9 1.6-11 1.6S9 30.6 4 29c0-5 0-10 2-17z" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/><path d="M11 3c0 3 2 4 5 4s5-1 5-4" fill="none" stroke="${c}" stroke-width="2"/></svg>`,
-  hat: (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 22l2-14h12l2 14z" fill="${c}" opacity=".25"/><path d="M8 22l2-14h12l2 14z" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/><ellipse cx="16" cy="24" rx="13" ry="4" fill="none" stroke="${c}" stroke-width="2"/><path d="M10 18h12" stroke="${c}" stroke-width="2"/></svg>`,
-  bag: (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="10" width="18" height="19" rx="5" fill="${c}" opacity=".25"/><rect x="7" y="10" width="18" height="19" rx="5" fill="none" stroke="${c}" stroke-width="2"/><path d="M12 10V7a4 4 0 0 1 8 0v3M11 18h10v6H11z" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/></svg>`,
   client: (c) => `<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="17" rx="3" fill="${c}" opacity=".25"/><rect x="4" y="6" width="24" height="17" rx="3" fill="none" stroke="${c}" stroke-width="2"/><path d="M12 27h8M16 23v4" stroke="${c}" stroke-width="2" stroke-linecap="round"/><path d="M11 11l3.2 3.5L11 18M17 18h4.5" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`
 };
-const ico = (name, c) => (ICONS[name] || ICONS.gem)(c || "#5fe1ff");
+const ico = (name, c) => (ICONS[name] || ICONS.client)(c || "#5fe1ff");
 
 /* ---------- каталог ---------- */
 function itemById(id) {
-  return CONFIG.client.concat(CONFIG.privileges, CONFIG.cases, CONFIG.cosmetics).find((x) => x.id === id);
+  return CONFIG.client.find((x) => x.id === id);
 }
 function renderCatalog() {
   $("#clientGrid").innerHTML = CONFIG.client.map((c) => `
@@ -713,44 +628,21 @@ function renderCatalog() {
       <button class="btn-add" type="button" data-add="${c.id}">+ В корзину</button>
     </article>`).join("");
 
-  $("#privilegesGrid").innerHTML = CONFIG.privileges.map((p) => `
-    <article class="card${p.hit ? " hit" : ""}" style="--accent:${p.accent}">
-      ${p.badge ? `<span class="card-badge">${esc(p.badge)}</span>` : ""}
-      <div class="card-ico">${ico(p.icon, p.accent)}</div>
-      <h3>${esc(p.name)}</h3>
-      <p class="c-desc">${esc(p.desc)}</p>
-      <div class="price"><b>${fmt(p.price)}</b></div>
-      <ul class="feat-list">${p.features.map((f) => `<li><svg viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-10.5"/></svg>${esc(f)}</li>`).join("")}</ul>
-      <button class="btn-add" type="button" data-add="${p.id}">+ В корзину</button>
-    </article>`).join("");
+  renderHelp();
+}
 
-  $("#casesGrid").innerHTML = CONFIG.cases.map((c) => `
-    <article class="card" style="--accent:${c.accent}">
-      ${c.badge ? `<span class="card-badge gold">${esc(c.badge)}</span>` : ""}
-      <div class="card-ico case-ico">${ico(c.icon, c.accent)}</div>
-      <h3>${esc(c.name)}</h3>
-      <p class="c-desc">${esc(c.desc)}</p>
-      <ul class="case-inside">${c.inside.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
-      <div class="price"><b>${fmt(c.price)}</b></div>
-      <button class="btn-add" type="button" data-add="${c.id}">+ В корзину</button>
-    </article>`).join("");
-
-  $("#cosmeticsGrid").innerHTML = CONFIG.cosmetics.map((c) => `
-    <article class="card c-card" style="--accent:${c.accent}">
-      ${c.badge ? `<span class="card-badge${c.freeBadge ? " free" : ""}">${esc(c.badge)}</span>` : ""}
-      <div class="card-ico">${ico(c.icon, c.accent)}</div>
-      <div class="c-body">
-        <div class="c-cat">${esc(c.cat)}</div>
-        <h3>${esc(c.name)}</h3>
-        <p class="c-desc">${esc(c.desc)}</p>
-      </div>
-      <div class="c-buy">
-        <div class="price${c.price === 0 ? " free" : ""}"><b>${c.price === 0 ? "Бесплатно" : fmt(c.price)}</b></div>
-        <button class="btn-add" type="button" data-add="${c.id}">+ В корзину</button>
-      </div>
-    </article>`).join("");
-
-  $("#faqList").innerHTML = CONFIG.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("");
+function renderHelp() {
+  const discord = CONFIG.discord;
+  const btn = $("#helpDiscord"), st = $("#helpStatus");
+  if (!btn || !st) return;
+  if (discord) {
+    btn.href = discord; btn.removeAttribute("aria-disabled");
+    st.textContent = "Напиши нам в Discord — поможем с выбором тарифа, оплатой и активацией.";
+  } else {
+    btn.href = "#"; btn.setAttribute("aria-disabled", "true");
+    btn.addEventListener("click", (e) => { e.preventDefault(); toast("Ссылка на Discord ещё не указана в настройках магазина", true); });
+    st.textContent = "Ссылка на Discord-сервер поддержки скоро появится здесь.";
+  }
 }
 
 /* ---------- корзина ---------- */
@@ -785,7 +677,7 @@ function renderCart() {
   const box = $("#cartItems");
   const ids = Object.keys(cart);
   if (!ids.length) {
-    box.innerHTML = `<div class="cart-empty"><svg viewBox="0 0 24 24"><path d="M4 5h2.2l2 10.5h9.6l1.9-7.5H7.3"/><circle cx="9.6" cy="19" r="1.4"/><circle cx="16.6" cy="19" r="1.4"/></svg><div>Корзина пока пуста.<br>Добавьте привилегию, кейс или косметику.</div></div>`;
+    box.innerHTML = `<div class="cart-empty"><svg viewBox="0 0 24 24"><path d="M4 5h2.2l2 10.5h9.6l1.9-7.5H7.3"/><circle cx="9.6" cy="19" r="1.4"/><circle cx="16.6" cy="19" r="1.4"/></svg><div>Корзина пока пуста.<br>Добавьте клиент на 30 дней, 90 дней или навсегда.</div></div>`;
     $("#cartFoot").hidden = true;
     return;
   }
@@ -856,7 +748,7 @@ function renderCheckoutForm() {
         <label for="coNote">Комментарий (необязательно)</label>
         <textarea id="coNote" name="note" maxlength="240" placeholder="Например: удобное время для связи"></textarea>
       </div>
-      <p class="pay-msg">Сейчас сайт формирует заявку: оплата проходит через поддержку в Discord. После подтверждения оплаты товар выдаётся в игре в течение 1–5 минут.</p>
+        <p class="pay-msg">Сейчас сайт формирует заявку: оплата проходит через поддержку в Discord. После подтверждения оплаты доступ к клиенту активируется в течение 1–5 минут.</p>
       <button class="btn btn-primary btn-block" type="submit">Подтвердить заказ</button>
     </form>`;
   $("#coClose").addEventListener("click", closePanels);
@@ -898,7 +790,7 @@ function showOrderSuccess(o) {
     <div class="order-ok">
       <div class="ok-ico"><svg viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-10.5"/></svg></div>
       <h2>Заказ сформирован</h2>
-      <p>Номер заказа — сохраните его. Скопируйте заявку и отправьте в поддержку, чтобы оплатить и получить товар.</p>
+      <p>Номер заказа — сохраните его. Скопируйте заявку и отправьте в поддержку, чтобы оплатить и активировать доступ к клиенту.</p>
       <div class="order-code">${esc(o.code)}</div>
       <div class="summary" style="text-align:left">${o.items.map((i) => `<div class="sum-row"><span>${esc(i.name)} × ${i.qty}</span><b>${i.price === 0 ? "0 ₽" : fmt(i.price * i.qty)}</b></div>`).join("")}<div class="sum-row sum-total"><span>Итого</span><b>${fmt(o.total)}</b></div></div>
       <div class="order-actions">
